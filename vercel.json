@@ -1,12 +1,1 @@
-{
-  "rewrites": [
-    {
-      "source": "/api/(.*)",
-      "destination": "https://api.hubos.com/api/$1"
-    },
-    {
-      "source": "/((?!api).*)",
-      "destination": "/"
-    }
-  ]
-}
+{"rewrites":[{"source":"/(.*)","destination":"/"}]}
