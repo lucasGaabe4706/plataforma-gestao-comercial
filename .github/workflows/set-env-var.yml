@@ -1,0 +1,37 @@
+name: Set VPS Env Variable
+
+on:
+  workflow_dispatch:
+    inputs:
+      key:
+        description: "Nome da variável (ex: SAP_SL_INSECURE_TLS)"
+        required: true
+        type: string
+      value:
+        description: "Valor da variável"
+        required: true
+        type: string
+      env_file:
+        description: "Caminho do .env no VPS"
+        required: false
+        default: "/var/www/hub-de-vendas/backend/.env"
+        type: string
+
+jobs:
+  set-env:
+    name: Atualizar variável no VPS
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Adicionar ou atualizar variável no .env
+        env:
+          VPS_PASS: ${{ secrets.VPS_PASSWORD }}
+          VAR_KEY: ${{ github.event.inputs.key }}
+          VAR_VALUE: ${{ github.event.inputs.value }}
+          ENV_FILE: ${{ github.event.inputs.env_file }}
+        run: |
+          sudo apt-get install -y sshpass
+          # Upsert: remove linha existente e adiciona ao final
+          sshpass -p "$VPS_PASS" \
+            ssh -o StrictHostKeyChecking=no root@31.97.64.89 \
+            "sed -i '/^${VAR_KEY}=/d' ${ENV_FILE} && echo '${VAR_KEY}=${VAR_VALUE}' >> ${ENV_FILE} && grep '${VAR_KEY}' ${ENV_FILE} && echo 'OK'"

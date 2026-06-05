@@ -1,0 +1,32 @@
+name: Run Migration
+
+on:
+  workflow_dispatch:
+    inputs:
+      sql:
+        description: "SQL a executar no banco hub_vendas"
+        required: true
+        type: string
+
+jobs:
+  migrate:
+    name: Executar migration no VPS
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Executar SQL via SSH
+        env:
+          VPS_PASS: ${{ secrets.VPS_PASSWORD }}
+          SQL_INPUT: ${{ github.event.inputs.sql }}
+        run: |
+          sudo apt-get install -y sshpass
+          # Divide por ";" e executa cada statement separadamente, ignorando erros esperados
+          echo "$SQL_INPUT" | tr ';' '\n' | while IFS= read -r stmt; do
+            stmt=$(echo "$stmt" | sed 's/^[[:space:]]*//;s/[[:space:]]*$//')
+            [ -z "$stmt" ] && continue
+            echo ">>> $stmt"
+            sshpass -p "$VPS_PASS" \
+              ssh -o StrictHostKeyChecking=no root@31.97.64.89 \
+              "cd /var/www/hub-de-vendas && mysql hub_vendas -e \"$stmt\"" \
+              || echo "Aviso: statement retornou erro (coluna já pode existir)"
+          done

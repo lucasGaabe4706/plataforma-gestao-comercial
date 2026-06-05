@@ -1,0 +1,1 @@
+ALTER TABLE orcamentos ADD COLUMN data_validade DATE NULL DEFAULT NULL;

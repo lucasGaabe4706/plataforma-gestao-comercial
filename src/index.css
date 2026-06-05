@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌗 Tema HubOS — Claro e Escuro */
+@layer base {
+  :root {
+    /* ===== 🎨 Tema Claro ===== */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    /* HubOS Blue #2561AB */
+    --primary: 211 64% 41%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 211 64% 35%;
+    
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 211 64% 95%;
+    --accent-foreground: 211 64% 41%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 211 64% 41%;
+
+    --radius: 0.75rem;
+
+    /* Badge colors */
+    --badge-blue: 211 64% 41%;
+    --badge-green: 142 71% 45%;
+    --badge-orange: 25 95% 53%;
+    --badge-purple: 262 52% 47%;
+
+    /* Chart colors */
+    --chart-1: 207 100% 24%;  /* #00437b — azul marinho — LATAM */
+    --chart-2: 216 34% 84%;   /* #c8d3e4 — azul acinzentado — APAC */
+    --chart-3: 98 46% 47%;    /* #6bb141 — verde — A Receber */
+    --chart-4: 38 90% 50%;    /* amber */
+    --chart-5: 195 100% 31%;  /* #00769c — azul petróleo — A Pagar */
+
+    /* Semantic colors */
+    --success: 142 71% 38%;
+    --warning: 38 92% 48%;
+
+    /* Sombra e transição */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* ===== 🌑 Tema Escuro ===== */
+  .dark {
+    --background: 240 10% 4%;
+    --foreground: 0 0% 98%;
+
+    --card: 240 10% 6%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 10% 6%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 211 64% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 211 64% 60%;
+
+    --secondary: 240 10% 10%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 10% 12%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 211 64% 25%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 10% 20%;
+    --input: 240 10% 20%;
+    --ring: 211 64% 60%;
+
+    --badge-blue: 211 64% 60%;
+    --badge-green: 142 71% 40%;
+    --badge-orange: 25 95% 60%;
+    --badge-purple: 262 52% 55%;
+
+    /* Chart colors — brighter for dark background */
+    --chart-1: 207 70% 50%;   /* #00437b → azul marinho — LATAM */
+    --chart-2: 216 35% 68%;   /* #c8d3e4 → azul acinzentado — APAC */
+    --chart-3: 98 48% 55%;    /* #6bb141 → verde — A Receber */
+    --chart-4: 38 90% 60%;    /* amber */
+    --chart-5: 195 80% 45%;   /* #00769c → azul petróleo — A Pagar */
+
+    --success: 142 71% 45%;
+    --warning: 38 92% 55%;
+  }
+
+  /* ===== ⚡ Transição entre temas ===== */
+  html {
+    @apply transition-colors duration-500;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+/* 🚀 Utilitários personalizados */
+@layer utilities {
+  .hover-scale {
+    @apply transition-transform duration-200 hover:scale-105;
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-md);
+  }
+
+  .shadow-card-hover {
+    box-shadow: var(--shadow-lg);
+  }
+}

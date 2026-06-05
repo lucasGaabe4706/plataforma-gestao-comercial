@@ -1,0 +1,20 @@
+name: Deploy Backend
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "backend/**"
+      - "package.json"
+      - ".github/workflows/**"
+
+jobs:
+  deploy:
+    name: Deploy no VPS
+    runs-on: self-hosted
+
+    steps:
+      - name: Executar deploy.sh
+        run: bash /var/www/hub-de-vendas/deploy.sh

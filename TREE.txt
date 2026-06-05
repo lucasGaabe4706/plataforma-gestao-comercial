@@ -1,0 +1,144 @@
+﻿vite_react_shadcn_ts/
+__src_files.txt
+backend/
+  db.js
+  routes/
+    propostas.js
+  server.js
+backup_temp/
+  formatters.ts
+components.json
+eslint.config.js
+estrutura_src.txt
+index.html
+package.json
+package-lock.json
+postcss.config.js
+public/
+  favicon.ico
+  hub.png
+  placeholder.svg
+  robots.txt
+README.md
+src/
+  App.tsx
+  assets/
+    LOGO TEISON BRANCO.png
+    products/
+      eletroposto_dc.png
+      noImage.png
+      portatil_mini.png
+      portatil_pro.png
+      smart_mini.png
+      smart_mini_silver.png
+      smart_ocpp.png
+      twins.png
+      wallbox.png
+    teison-logo.png
+    user-avatar.png
+    users/
+      Lucas.png
+  components/
+    CardAprovacao.tsx
+    DashboardPropostas.tsx
+    Footer.tsx
+    Header.tsx
+    ProductCard.tsx
+    ProtectedRoute.tsx
+    Stepper.tsx
+    ui/
+      accordion.tsx
+      alert.tsx
+      alert-dialog.tsx
+      aspect-ratio.tsx
+      avatar.tsx
+      badge.tsx
+      breadcrumb.tsx
+      button.tsx
+      calendar.tsx
+      card.tsx
+      carousel.tsx
+      chart.tsx
+      checkbox.tsx
+      collapsible.tsx
+      command.tsx
+      context-menu.tsx
+      dialog.tsx
+      drawer.tsx
+      dropdown-menu.tsx
+      form.tsx
+      hover-card.tsx
+      input.tsx
+      input-otp.tsx
+      label.tsx
+      menubar.tsx
+      navigation-menu.tsx
+      pagination.tsx
+      popover.tsx
+      progress.tsx
+      radio-group.tsx
+      resizable.tsx
+      scroll-area.tsx
+      select.tsx
+      separator.tsx
+      sheet.tsx
+      sidebar.tsx
+      skeleton.tsx
+      slider.tsx
+      sonner.tsx
+      switch.tsx
+      table.tsx
+      tabs.tsx
+      textarea.tsx
+      toast.tsx
+      toaster.tsx
+      toggle.tsx
+      toggle-group.tsx
+      tooltip.tsx
+      use-toast.ts
+    UserMenu.tsx
+  context/
+    ProposalContext.tsx
+  hooks/
+    use-mobile.tsx
+    useTheme.ts
+    use-toast.ts
+  index.css
+  integrations/
+    mocks/
+      authMock.ts
+      usersMock.ts
+    supabase/
+      client.ts
+      types.ts
+  layouts/
+    AdminLayout.tsx
+    OperacoesLayout.tsx
+  lib/
+    formatters.ts
+    utils.ts
+  main.tsx
+  pages/
+    Admin/
+      Aprovacoes.tsx
+      Colaboradores.tsx
+      Dashboard.tsx
+      Produtos.tsx
+    AprovarPropostas.tsx
+    Auth.tsx
+    Dados.tsx
+    DashboardPropostasPage.tsx
+    Home.tsx
+    NotFound.tsx
+    Operacoes/
+      Estoque.tsx
+      Importacoes.tsx
+    Produtos.tsx
+    PropostaComercial.tsx
+    Revisao.tsx
+  vite-env.d.ts
+tailwind.config.ts
+tsconfig.app.json
+tsconfig.json
+tsconfig.node.json
+vite.config.ts

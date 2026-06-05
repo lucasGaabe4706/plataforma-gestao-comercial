@@ -1,0 +1,23 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#EFF6FF"/>
+  <!-- device body -->
+  <rect x="80" y="95" width="140" height="90" rx="10" fill="#BFDBFE" stroke="#3B82F6" stroke-width="2"/>
+  <!-- status leds -->
+  <circle cx="102" cy="116" r="6" fill="#22C55E"/>
+  <circle cx="122" cy="116" r="6" fill="#3B82F6"/>
+  <circle cx="142" cy="116" r="6" fill="#94A3B8"/>
+  <!-- ethernet ports -->
+  <rect x="96"  y="140" width="18" height="14" rx="2" fill="#3B82F6" opacity=".7"/>
+  <rect x="120" y="140" width="18" height="14" rx="2" fill="#3B82F6" opacity=".5"/>
+  <rect x="144" y="140" width="18" height="14" rx="2" fill="#3B82F6" opacity=".3"/>
+  <!-- antenna -->
+  <line x1="190" y1="94" x2="190" y2="62" stroke="#3B82F6" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="190" cy="58" r="5" fill="#3B82F6"/>
+  <!-- wifi signal arc -->
+  <path d="M150 220 Q150 188 175 175" fill="none" stroke="#93C5FD" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M150 220 Q150 178 185 162" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M150 220 Q150 168 195 149" fill="none" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- label -->
+  <text x="150" y="248" font-family="Inter,ui-sans-serif,sans-serif" font-size="14" font-weight="600" fill="#1D4ED8" text-anchor="middle">FlowEdge Mini</text>
+  <text x="150" y="265" font-family="Inter,ui-sans-serif,sans-serif" font-size="11" fill="#64748B" text-anchor="middle">Gateway IoT Compacto</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#FFF1F2"/>
+  <!-- server chassis 2U -->
+  <rect x="45" y="82" width="210" height="50" rx="5" fill="#FECDD3" stroke="#E11D48" stroke-width="2"/>
+  <rect x="45" y="138" width="210" height="50" rx="5" fill="#FECDD3" stroke="#E11D48" stroke-width="2"/>
+  <!-- unit 1 internals -->
+  <rect x="58" y="92"  width="60" height="30" rx="3" fill="#1C1917"/>
+  <text x="88" y="111" font-family="monospace,sans-serif" font-size="8" fill="#FCA5A5" text-anchor="middle">EDGE-01</text>
+  <circle cx="134" cy="99"  r="4" fill="#22C55E"/>
+  <circle cx="134" cy="112" r="4" fill="#22C55E"/>
+  <circle cx="150" cy="99"  r="4" fill="#F59E0B"/>
+  <circle cx="150" cy="112" r="4" fill="#94A3B8"/>
+  <rect x="165" y="92"  width="14" height="10" rx="2" fill="#E11D48" opacity=".7"/>
+  <rect x="183" y="92"  width="14" height="10" rx="2" fill="#E11D48" opacity=".7"/>
+  <rect x="201" y="92"  width="14" height="10" rx="2" fill="#9F1239" opacity=".6"/>
+  <rect x="219" y="92"  width="22" height="22" rx="3" fill="#881337"/>
+  <text x="230" y="107" font-family="monospace,sans-serif" font-size="7" fill="#FCA5A5" text-anchor="middle">PWR</text>
+  <!-- unit 2 internals -->
+  <rect x="58" y="148" width="60" height="30" rx="3" fill="#1C1917"/>
+  <text x="88" y="167" font-family="monospace,sans-serif" font-size="8" fill="#FCA5A5" text-anchor="middle">EDGE-02</text>
+  <circle cx="134" cy="155" r="4" fill="#94A3B8"/>
+  <circle cx="134" cy="168" r="4" fill="#94A3B8"/>
+  <circle cx="150" cy="155" r="4" fill="#94A3B8"/>
+  <circle cx="150" cy="168" r="4" fill="#94A3B8"/>
+  <rect x="165" y="148" width="14" height="10" rx="2" fill="#9F1239" opacity=".5"/>
+  <rect x="183" y="148" width="14" height="10" rx="2" fill="#9F1239" opacity=".5"/>
+  <!-- label -->
+  <text x="150" y="224" font-family="Inter,ui-sans-serif,sans-serif" font-size="14" font-weight="600" fill="#881337" text-anchor="middle">NexCore Edge</text>
+  <text x="150" y="241" font-family="Inter,ui-sans-serif,sans-serif" font-size="11" fill="#64748B" text-anchor="middle">Servidor Edge Computing</text>
+</svg>

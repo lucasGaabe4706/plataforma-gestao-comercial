@@ -1,0 +1,21 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#F5F3FF"/>
+  <!-- AP disc body -->
+  <ellipse cx="150" cy="155" rx="75" ry="18" fill="#DDD6FE" stroke="#7C3AED" stroke-width="1.5"/>
+  <ellipse cx="150" cy="148" rx="75" ry="18" fill="#C4B5FD" stroke="#7C3AED" stroke-width="2"/>
+  <!-- inner disc -->
+  <ellipse cx="150" cy="145" rx="40" ry="10" fill="#A78BFA"/>
+  <ellipse cx="150" cy="143" rx="40" ry="10" fill="#8B5CF6"/>
+  <!-- center indicator LED -->
+  <circle cx="150" cy="141" r="7" fill="#EDE9FE"/>
+  <circle cx="150" cy="141" r="4" fill="#7C3AED"/>
+  <!-- wifi rings above -->
+  <path d="M110 120 Q150 95 190 120" fill="none" stroke="#C4B5FD" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M122 108 Q150 88 178 108" fill="none" stroke="#A78BFA" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M134 97  Q150 82 166 97"  fill="none" stroke="#7C3AED" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- mounting stud -->
+  <rect x="144" y="165" width="12" height="20" rx="4" fill="#6D28D9"/>
+  <!-- label -->
+  <text x="150" y="216" font-family="Inter,ui-sans-serif,sans-serif" font-size="14" font-weight="600" fill="#4C1D95" text-anchor="middle">GridAP X6</text>
+  <text x="150" y="233" font-family="Inter,ui-sans-serif,sans-serif" font-size="11" fill="#64748B" text-anchor="middle">Access Point Wi-Fi 6E</text>
+</svg>

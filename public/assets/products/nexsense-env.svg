@@ -1,0 +1,20 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#F0FDFA"/>
+  <!-- dome body -->
+  <ellipse cx="150" cy="170" rx="70" ry="14" fill="#99F6E4" stroke="#0D9488" stroke-width="1.5"/>
+  <path d="M80 170 Q80 100 150 85 Q220 100 220 170 Z" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <!-- sensor grille lines on dome -->
+  <path d="M85 168 Q85 115 150 100 Q215 115 215 168" fill="none" stroke="#5EEAD4" stroke-width="1" opacity=".6"/>
+  <path d="M95 170 Q95 120 150 107 Q205 120 205 170" fill="none" stroke="#5EEAD4" stroke-width="1" opacity=".4"/>
+  <!-- center LED indicator -->
+  <circle cx="150" cy="148" r="10" fill="#0D9488"/>
+  <circle cx="150" cy="148" r="5" fill="#99F6E4"/>
+  <!-- CO2 / humidity icons -->
+  <text x="115" y="140" font-family="monospace,sans-serif" font-size="9" fill="#0F766E" opacity=".8">CO₂</text>
+  <text x="172" y="140" font-family="monospace,sans-serif" font-size="9" fill="#0F766E" opacity=".8">RH%</text>
+  <!-- base -->
+  <rect x="130" y="183" width="40" height="12" rx="4" fill="#0D9488"/>
+  <!-- label -->
+  <text x="150" y="224" font-family="Inter,ui-sans-serif,sans-serif" font-size="14" font-weight="600" fill="#134E4A" text-anchor="middle">NexSense Env</text>
+  <text x="150" y="241" font-family="Inter,ui-sans-serif,sans-serif" font-size="11" fill="#64748B" text-anchor="middle">Sensor Ambiental Multi</text>
+</svg>
